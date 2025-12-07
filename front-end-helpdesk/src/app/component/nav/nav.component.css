@@ -1,0 +1,102 @@
+/* 🌐 Contêiner Principal */
+.container {
+  height: 100vh;
+  font-family: 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+/* 🧭 BARRA LATERAL – AZUL PROFISSIONAL */
+.sidenav {
+  width: 130px;
+  background-color: #0A1A2F; /* Azul marinho profundo */
+  color: #E8EEF7;            /* Azul acinzentado claro */
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.4);
+  padding-top: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* ÍCONES */
+mat-icon {
+  margin-right: 10px;
+  color: #E8EEF7;
+}
+
+/* LINKS */
+a {
+  color: #E8EEF7;
+  text-decoration: none;
+  font-weight: 300;
+  transition: 0.2s;
+}
+
+/* 🚀 HOVER DOS ITEMS DO MENU */
+mat-list-item {
+  padding: 10px 15px;
+  width: 100%;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+mat-list-item:hover {
+  background-color: #123456; /* Azul médio elegante */
+  color: #FFFFFF;
+}
+
+/* 📄 CONTEÚDO PRINCIPAL – FUNDO AZUL CLARINHO */
+.conteudo {
+  padding: 20px;
+  background-color: #F4F8FF; /* Azul quase branco */
+}
+
+/* 🔘 BOTÃO DE MENU */
+.botao-menu {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1D6BF3; /* Azul vivo */
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.20);
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+.botao-menu:hover {
+  background-color: #1650B8; /* Azul mais escuro */
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.botao-menu:active {
+  transform: translateY(2px);
+}
+
+/* ÍCONE DO BOTÃO */
+.icon-menu {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 🎯 AREA SUPERIOR DA HOME */
+.logo-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #123456;
+  background-color: #0A1A2F; /* mesmo da sidenav */
+}
+
+/* LOGO (caso exista) */
+.logo {
+  width: 40px;
+  height: 40px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}

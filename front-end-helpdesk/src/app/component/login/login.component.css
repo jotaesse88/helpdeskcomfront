@@ -1,0 +1,66 @@
+/* ===== CONTAINER PRINCIPAL ===== */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #F3F4F6;
+  padding: 20px;
+}
+
+/* ===== CARD ===== */
+.login-card {
+  width: 420px; /* 🔥 Aumentei o tamanho */
+  background: white;
+  padding: 40px 45px; /* 🔥 Mais espaçamento interno */
+  border-radius: 16px;
+  border: 1px solid #D1D5DB;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+/* ===== TÍTULO ===== */
+.login-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1E3A8A;
+  margin-bottom: 30px;
+}
+
+/* ===== INPUTS ===== */
+.login-input {
+  margin-bottom: 20px;
+}
+
+.login-input input {
+  width: 100%;
+  padding: 14px 12px; /* 🔥 Inputs maiores e mais confortáveis */
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-size: 15px;
+}
+
+.login-input input:focus {
+  border-color: #2563EB;
+}
+
+/* ===== BOTÃO ===== */
+.login-button {
+  width: 100%;
+  padding: 14px;
+  background: #2563EB;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-button:hover {
+  background: #1E3A8A;
+}

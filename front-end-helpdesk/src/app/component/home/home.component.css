@@ -1,0 +1,24 @@
+/* ===== HOME ===== */
+
+.home-container {
+  padding: 30px;
+  text-align: center;
+  background-color: #f5f8ff; /* Azul bem claro */
+  min-height: 100vh;
+}
+
+h1 {
+  color: #1a73e8; /* Azul Google */
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+button, .card {
+  background-color: #1a73e8 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+button:hover, .card:hover {
+  background-color: #1558b0 !important;
+}

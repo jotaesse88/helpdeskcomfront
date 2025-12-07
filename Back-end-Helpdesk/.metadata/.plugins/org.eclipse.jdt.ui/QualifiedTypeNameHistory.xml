@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="javax.validation.constraints.AssertFalse"/>
+    <fullyQualifiedTypeName name="com.turmaa.helpdesk.domain.Tecnico"/>
+    <fullyQualifiedTypeName name="com.turmaa.helpdesk.domain.enums.Perfil"/>
+    <fullyQualifiedTypeName name="com.turmaa.helpdesk.repositories.TecnicoRepository"/>
+    <fullyQualifiedTypeName name="ch.qos.logback.core.status.Status"/>
+    <fullyQualifiedTypeName name="com.sun.org.apache.xerces.internal.util.URI"/>
+    <fullyQualifiedTypeName name="com.sun.el.stream.Optional"/>
+    <fullyQualifiedTypeName name="javassist.tools.rmi.ObjectNotFoundException"/>
+    <fullyQualifiedTypeName name="com.turmaa.helpdesk.service.exceptions.DataIntegrityViolationException"/>
+    <fullyQualifiedTypeName name="com.turmaa.helpdesk.service.exceptions.ObjectNotFoundException"/>
+    <fullyQualifiedTypeName name="antlr.collections.List"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="org.springframework.web.cors.reactive.UrlBasedCorsConfigurationSource"/>
+    <fullyQualifiedTypeName name="org.hibernate.cfg.Environment"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="org.springframework.web.cors.CorsConfigurationSource"/>
+    <fullyQualifiedTypeName name="com.turmaa.helpdesk.security.JWTAuthorizationFilter"/>
+    <fullyQualifiedTypeName name="com.fasterxml.jackson.annotation.JsonProperty.Access"/>
+</qualifiedTypeNameHistroy>
